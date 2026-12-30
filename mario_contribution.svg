@@ -449,7 +449,7 @@
   <rect x="418" y="110" width="10" height="10" class="empty" />
   <rect x="418" y="124" width="10" height="10" class="empty" />
   <rect x="432" y="40" width="10" height="10" class="empty" />
-  <rect x="432" y="54" width="10" height="10" class="lvl2" />
+  <rect x="432" y="54" width="10" height="10" class="lvl1" />
   <rect x="432" y="68" width="10" height="10" class="empty" />
   <rect x="432" y="82" width="10" height="10" class="empty" />
   <rect x="432" y="96" width="10" height="10" class="lvl1" />
@@ -618,7 +618,8 @@
   <rect x="754" y="124" width="10" height="10" class="lvl2" />
   <rect x="768" y="40" width="10" height="10" class="empty" />
   <rect x="768" y="54" width="10" height="10" class="lvl4" />
-  <rect x="768" y="68" width="10" height="10" class="empty" />
+  <rect x="768" y="68" width="10" height="10" class="lvl4" />
+  <rect x="768" y="82" width="10" height="10" class="empty" />
   <g transform="translate(82, 95)">
     <g>
       <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.085;0.115;1" dur="20s" repeatCount="indefinite" />
@@ -641,6 +642,13 @@
     </g>
   </g>
   <g transform="translate(768, 42)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.895;0.925;1" dur="20s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.895;0.925;1" dur="20s" repeatCount="indefinite" />
+      <use href="#coin" x="0" y="0" />
+    </g>
+  </g>
+  <g transform="translate(768, 56)">
     <g>
       <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.895;0.925;1" dur="20s" repeatCount="indefinite" />
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.895;0.925;1" dur="20s" repeatCount="indefinite" />
